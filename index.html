@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>接水果大作戰 | Fruit Catch Battle</title>
+    <meta name="description" content="休閒反應類網頁遊戲，測試你的專注力與反應速度！">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- HUD: 分數與生命值 -->
+        <div id="hud" class="hidden">
+            <div class="hud-item score-container">分數: <span id="score">0</span></div>
+            <div class="hud-item lives-container">生命: <span id="lives">❤️❤️❤️</span></div>
+        </div>
+
+        <canvas id="gameCanvas" width="400" height="600"></canvas>
+
+        <!-- 開始畫面 -->
+        <div id="start-screen" class="overlay">
+            <div class="glass-panel">
+                <h1>接水果大作戰</h1>
+                <p>左右移動籃子，接住掉落的水果！</p>
+                <div class="fruit-icons">🍎 🍌 🍉 🍇 🍓</div>
+                <button id="start-btn" class="primary-btn">開始遊戲</button>
+            </div>
+        </div>
+
+        <!-- 結束畫面 -->
+        <div id="game-over-screen" class="overlay hidden">
+            <div class="glass-panel">
+                <h2>遊戲結束</h2>
+                <p>最終得分: <span id="final-score">0</span></p>
+                <button id="restart-btn" class="primary-btn">重新開始</button>
+            </div>
+        </div>
+
+        <!-- 倒數畫面 -->
+        <div id="countdown-screen" class="overlay hidden">
+            <div class="glass-panel">
+                <h1 id="countdown-text" style="font-size: 80px; margin: 0;">3</h1>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
